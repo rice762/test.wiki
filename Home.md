@@ -1,6 +1,6 @@
 Welcome to the test wiki!
-プロジェクト管理
-　wbs作成
+
+*プロジェクト管理wbs作成
 　購入リスト
 　進捗報告レポート
 
