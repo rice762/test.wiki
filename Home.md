@@ -1,7 +1,7 @@
 Welcome to the test wiki!
 
 * プロジェクト管理
-wbs作成→
+> 1. *   wbs作成→
 > 1. * 　購入リスト→
 > 1. * 　進捗報告レポート→
 > 1. * 　wbs管理→
